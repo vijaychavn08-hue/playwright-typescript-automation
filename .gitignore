@@ -1,0 +1,19 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+allure-results/
+allure-report/
+
+# Environment Variables
+.env
+.env.local
+
+# IDE & OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

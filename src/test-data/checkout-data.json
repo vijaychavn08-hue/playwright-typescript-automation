@@ -1,0 +1,25 @@
+{
+  "validCustomer": {
+    "firstName": "Vijay",
+    "lastName": "Chavan",
+    "postalCode": "411001"
+  },
+  "missingFirstName": {
+    "firstName": "",
+    "lastName": "Chavan",
+    "postalCode": "411001",
+    "expectedError": "Error: First Name is required"
+  },
+  "missingLastName": {
+    "firstName": "Vijay",
+    "lastName": "",
+    "postalCode": "411001",
+    "expectedError": "Error: Last Name is required"
+  },
+  "missingPostalCode": {
+    "firstName": "Vijay",
+    "lastName": "Chavan",
+    "postalCode": "",
+    "expectedError": "Error: Postal Code is required"
+  }
+}
